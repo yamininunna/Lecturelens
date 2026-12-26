@@ -1,9 +1,8 @@
 <p align="center">
-  <img src=""C:\Users\yamin\Downloads\LectureLens_ Smarter Learning Assistant.png""
+  <img src="./screenshots/lecturelens_logo.png"
        width="500"
        alt="LectureLens Logo">
 </p>
-
 <h1 align="center">LectureLens</h1>
 
 <p align="center">
