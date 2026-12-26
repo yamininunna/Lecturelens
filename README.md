@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="screenshots/lecturelens_logo.png"
+       width="500"
+       alt="LectureLens Logo">
+</p>
+
+<h1 align="center">LectureLens</h1>
+
+<p align="center">
+  Listen. Understand. Learn.
+</p>
 # 🎓 LectureLens – Multilingual AI Learning Assistant
 
 ### Transform Lectures into Smart Study Materials!
