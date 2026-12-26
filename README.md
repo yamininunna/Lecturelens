@@ -67,17 +67,4 @@ To make learning easier and more accessible by transforming lengthy lectures int
 Created as an AI-powered learning assistant project.
 
 ---
-## 📸 Application Screenshots
-
-### Login Page
-![Login](screenshots/login.png)
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Knowledge Garden
-![Knowledge Garden](screenshots/knowledge_garden.png)
-
-### Study Hub
-![Study Hub](screenshots/study_hub.png)
 **LectureLens – Listen. Understand. Learn.**
