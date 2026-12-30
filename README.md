@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="screenshots/LectureLens_ Smarter Learning Assistant.png"
-       width="500"
-       alt="LectureLens Logo">
-</p>
 <h1 align="center">LectureLens</h1>
 
 <p align="center">
